@@ -1,2 +1,2 @@
-# Data---Structure---And---Applications
+# Data-Structure-And-Applications
 Data structure Programs in C
